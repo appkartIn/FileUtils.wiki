@@ -20,9 +20,10 @@ FileUtil is library Project which is used for read and write files(byteArray) in
 			e.printStackTrace();
 		}
 
-## For read and write byteArray in/from internal Storage
+## For read and write byteArray in/from external Storage
 
-try {
+		
+		try {
 			FileUtil.writeFileInExternalStorage("test.png", image);
 		} catch (UnsupportedEncodingException e) {
 			// TODO Auto-generated catch block
